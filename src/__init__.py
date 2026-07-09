@@ -1,0 +1,1 @@
+"""Price elasticity project package."""
